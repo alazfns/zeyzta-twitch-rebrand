@@ -3,22 +3,25 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>zeyzta — Apex Legends Pembe &amp; Lila Twitch Marka Sunumu</title>
-<meta name="description" content="zeyzta Twitch kanalı için 5'li Şeffaf PNG AAA 3D Apex Legends panel seti, esports logosu, kanal puanı, emote ve abone rozetleri." />
-<link rel="icon" type="image/png" href="downloads/logo-ve-kanal-puani/zeyzta_esports_logo_112x112.png" />
+<title>zeyzta — V2 Olgun Palet | Apex × WoW Twitch Marka Sunumu</title>
+<meta name="description" content="zeyzta Twitch kanalı için aşırı pembeden arındırılmış V2 Olgun Palet 5'li Şeffaf PNG panel seti, WoW × Apex sanat yönetimi, logo, kanal puanı, emote ve rozetler." />
+<link rel="icon" type="image/png" href="downloads/logo-ve-kanal-puani/zeyzta_esports_logo_v2_112x112.png" />
 <style>
   :root {
-    --bg: #0b0a0f;
-    --bg-card: #181522;
+    --bg: #0c0b10;
+    --bg-card: #15141d;
+    --bg-card-2: #1a1824;
     --twitch-bg: #0e0e10;
     --twitch-chat: #18181b;
-    --border: rgba(210, 155, 255, 0.16);
-    --border-hot: rgba(255, 92, 184, 0.48);
-    --pink: #ff55b8;
-    --lilac: #c88cff;
-    --white: #f7f4ff;
-    --text: #dedbe8;
-    --muted: #9891ad;
+    --border: rgba(168, 158, 198, 0.16);
+    --border-accent: rgba(162, 130, 214, 0.45);
+    --steel: #8e97a8;
+    --bronze: #bfa06a;
+    --lilac: #a282d6;
+    --rose: #c85c84;
+    --white: #f4f2fa;
+    --text: #dad7e6;
+    --muted: #938ea6;
   }
   body.light-preview {
     --twitch-bg: #f7f7f8;
@@ -29,11 +32,12 @@
   body {
     font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
     background:
-      radial-gradient(1200px 600px at 15% -5%, rgba(255, 85, 184, 0.16), transparent 60%),
-      radial-gradient(1000px 550px at 88% 8%, rgba(190, 120, 255, 0.16), transparent 60%),
+      radial-gradient(1100px 550px at 14% -5%, rgba(162, 130, 214, 0.14), transparent 60%),
+      radial-gradient(950px 500px at 88% 8%, rgba(191, 160, 106, 0.08), transparent 58%),
+      radial-gradient(700px 450px at 50% 0%, rgba(200, 92, 132, 0.07), transparent 55%),
       var(--bg);
     color: var(--text);
-    line-height: 1.55;
+    line-height: 1.56;
     overflow-x: hidden;
   }
   .checker {
@@ -49,7 +53,7 @@
   .topbar {
     position: sticky; top: 0; z-index: 50;
     backdrop-filter: blur(14px);
-    background: rgba(11, 10, 15, 0.86);
+    background: rgba(12, 11, 16, 0.88);
     border-bottom: 1px solid var(--border);
   }
   .topbar-inner {
@@ -58,67 +62,67 @@
   }
   .brand {
     display: flex; align-items: center; gap: 11px;
-    text-decoration: none; color: var(--white); font-weight: 800; letter-spacing: 0.04em; font-size: 15.5px;
+    text-decoration: none; color: var(--white); font-weight: 800; letter-spacing: 0.05em; font-size: 15px;
   }
-  .brand img { width: 34px; height: 34px; filter: drop-shadow(0 0 8px rgba(255, 85, 184, 0.45)); }
+  .brand img { width: 34px; height: 34px; filter: drop-shadow(0 0 8px rgba(162, 130, 214, 0.4)); }
   .nav-links { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
   .nav-links a {
     text-decoration: none; color: var(--muted); font-size: 13px; font-weight: 600;
     padding: 6px 11px; border-radius: 999px; border: 1px solid transparent; transition: all 0.2s ease;
   }
-  .nav-links a:hover { color: var(--white); background: rgba(200, 140, 255, 0.12); border-color: var(--border); }
+  .nav-links a:hover { color: var(--white); background: rgba(162, 130, 214, 0.14); border-color: var(--border); }
   .nav-links a.cta-dl {
-    background: linear-gradient(90deg, var(--pink), var(--lilac));
-    color: #13091a; font-weight: 800; padding: 7px 14px;
+    background: linear-gradient(95deg, #c6b4e8, #bfa06a);
+    color: #121019; font-weight: 800; padding: 7px 14px;
   }
 
   .container { max-width: 1320px; margin: 0 auto; padding: 0 24px 80px; }
   .hero {
-    padding: 52px 0 38px;
-    display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center;
+    padding: 50px 0 38px;
+    display: grid; grid-template-columns: 1.22fr 0.78fr; gap: 36px; align-items: center;
   }
   @media (max-width: 960px) { .hero { grid-template-columns: 1fr; text-align: center; } .hero-actions, .hero-stats { justify-content: center; } }
   .pill {
     display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
-    background: linear-gradient(90deg, rgba(255, 85, 184, 0.16), rgba(200, 140, 255, 0.16));
-    border: 1px solid var(--border-hot); color: #ffb8e2;
+    background: rgba(162, 130, 214, 0.12);
+    border: 1px solid var(--border-accent); color: #d9ccf2;
     font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px;
   }
-  .hero h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.08; font-weight: 900; color: var(--white); letter-spacing: -0.02em; margin-bottom: 16px; }
+  .hero h1 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.09; font-weight: 900; color: var(--white); letter-spacing: -0.02em; margin-bottom: 16px; }
   .hero h1 span {
-    background: linear-gradient(95deg, #ffffff 0%, #f0c4ff 45%, #ff55b8 100%);
+    background: linear-gradient(95deg, #ffffff 0%, #d2c2f0 55%, #bfa06a 100%);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
   }
-  .hero p { font-size: 16px; color: var(--muted); max-width: 610px; margin-bottom: 24px; }
-  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
+  .hero p { font-size: 15.5px; color: var(--muted); max-width: 620px; margin-bottom: 24px; }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
   .btn-primary {
     display: inline-flex; align-items: center; gap: 8px;
-    background: linear-gradient(95deg, var(--pink), var(--lilac));
-    color: #13091a; font-weight: 800; font-size: 14px; text-decoration: none;
-    padding: 12px 22px; border-radius: 12px; box-shadow: 0 10px 30px rgba(255, 85, 184, 0.28);
+    background: linear-gradient(95deg, #d7c7f5, #bfa06a);
+    color: #121019; font-weight: 800; font-size: 14px; text-decoration: none;
+    padding: 12px 22px; border-radius: 12px; box-shadow: 0 10px 28px rgba(162, 130, 214, 0.22);
     transition: transform 0.2s ease, filter 0.2s ease;
   }
-  .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.07); }
+  .btn-primary:hover { transform: translateY(-2px); filter: brightness(1.05); }
   .btn-ghost {
     display: inline-flex; align-items: center; gap: 8px;
     background: var(--bg-card); color: var(--white); font-weight: 700; font-size: 14px; text-decoration: none;
     padding: 12px 20px; border-radius: 12px; border: 1px solid var(--border);
   }
-  .btn-ghost:hover { border-color: var(--pink); background: rgba(255, 85, 184, 0.12); }
+  .btn-ghost:hover { border-color: var(--lilac); background: rgba(162, 130, 214, 0.12); }
   .hero-stats { display: flex; gap: 12px; flex-wrap: wrap; }
-  .stat-chip { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 11px 16px; min-width: 122px; }
-  .stat-chip b { display: block; font-size: 21px; color: var(--white); line-height: 1.1; }
-  .stat-chip span { font-size: 12px; color: var(--lilac); font-weight: 600; }
+  .stat-chip { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 11px 16px; min-width: 120px; }
+  .stat-chip b { display: block; font-size: 20px; color: var(--white); line-height: 1.1; }
+  .stat-chip span { font-size: 12px; color: var(--steel); font-weight: 600; }
 
   .hero-visual {
-    background: radial-gradient(circle at 50% 50%, rgba(255, 85, 184, 0.2), rgba(20, 16, 30, 0.92) 68%);
-    border: 1px solid var(--border); border-radius: 24px; padding: 28px;
+    background: radial-gradient(circle at 50% 45%, rgba(162, 130, 214, 0.17), rgba(18, 17, 26, 0.94) 68%);
+    border: 1px solid var(--border); border-radius: 22px; padding: 28px;
     display: flex; flex-direction: column; align-items: center; gap: 16px;
     box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
   }
   .hero-visual img.main-crest {
-    width: 230px; height: 230px; object-fit: contain;
-    filter: drop-shadow(0 16px 36px rgba(255, 85, 184, 0.32));
+    width: 225px; height: 225px; object-fit: contain;
+    filter: drop-shadow(0 16px 32px rgba(162, 130, 214, 0.28));
     transition: transform 0.35s ease; cursor: zoom-in;
   }
   .hero-visual img.main-crest:hover { transform: translateY(-6px) scale(1.03); }
@@ -133,26 +137,35 @@
     display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap;
     margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 14px;
   }
-  .sec-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pink); margin-bottom: 4px; }
-  .sec-head h2 { font-size: clamp(24px, 3vw, 32px); color: var(--white); font-weight: 800; }
-  .sec-desc { color: var(--muted); font-size: 14px; max-width: 560px; }
+  .sec-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bronze); margin-bottom: 4px; }
+  .sec-head h2 { font-size: clamp(23px, 3vw, 31px); color: var(--white); font-weight: 800; }
+  .sec-desc { color: var(--muted); font-size: 14px; max-width: 580px; }
+
+  .sim-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn {
+    background: var(--bg-card); color: var(--white); border: 1px solid var(--border);
+    padding: 8px 13px; border-radius: 10px; font-size: 12.5px; font-weight: 700; cursor: pointer; transition: all 0.2s ease;
+  }
+  .btn.active, .btn:hover {
+    background: rgba(162, 130, 214, 0.2); border-color: var(--lilac); color: #ffffff;
+  }
 
   .dl-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
   .dl-pill {
     display: inline-flex; align-items: center; gap: 5px; text-decoration: none;
-    background: rgba(200, 140, 255, 0.12); color: #efd8ff;
+    background: rgba(162, 130, 214, 0.12); color: #e2d8f7;
     border: 1px solid var(--border); border-radius: 8px; padding: 5px 10px;
     font-size: 12px; font-weight: 700; transition: all 0.15s ease;
   }
-  .dl-pill:hover { background: rgba(255, 85, 184, 0.22); border-color: var(--pink); color: #ffffff; }
+  .dl-pill:hover { background: rgba(191, 160, 106, 0.22); border-color: var(--bronze); color: #ffffff; }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   @media (max-width: 960px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
 
   .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; padding: 20px; transition: border-color 0.2s ease; }
-  .card:hover { border-color: var(--border-hot); }
-  .card h3 { color: var(--white); font-size: 17px; margin-bottom: 5px; }
+  .card:hover { border-color: var(--border-accent); }
+  .card h3 { color: var(--white); font-size: 17px; margin-bottom: 6px; }
   .card p { color: var(--muted); font-size: 13.5px; }
   .img-box {
     background: #0e0e10; border-radius: 12px; padding: 16px; margin-bottom: 14px;
@@ -160,13 +173,34 @@
   }
   .img-box img { max-width: 100%; max-height: 240px; object-fit: contain; cursor: zoom-in; }
 
-  .sim-controls { display: flex; gap: 10px; flex-wrap: wrap; }
-  .btn {
-    background: var(--bg-card); color: var(--white); border: 1px solid var(--border);
-    padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 700; cursor: pointer; transition: all 0.2s ease;
+  /* Art Direction Cards (WoW x Apex) */
+  .dir-card {
+    background: linear-gradient(160deg, #171622, #111018);
+    border: 1px solid var(--border); border-radius: 18px; padding: 22px;
+    display: flex; flex-direction: column; gap: 12px;
   }
-  .btn.active, .btn:hover { background: linear-gradient(90deg, rgba(255, 85, 184, 0.25), rgba(200, 140, 255, 0.25)); border-color: var(--pink); }
+  .dir-tag {
+    align-self: flex-start; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 999px; background: rgba(191, 160, 106, 0.14); color: var(--bronze); border: 1px solid rgba(191, 160, 106, 0.35);
+  }
+  .mini-swatches { display: flex; gap: 6px; margin-top: 4px; }
+  .mini-sw {
+    flex: 1; height: 28px; border-radius: 6px; cursor: pointer; position: relative;
+    border: 1px solid rgba(255,255,255,0.12); transition: transform 0.15s ease;
+  }
+  .mini-sw:hover { transform: scaleY(1.15); }
 
+  .storyboard-table {
+    width: 100%; border-collapse: collapse; margin-top: 20px; background: var(--bg-card);
+    border-radius: 16px; overflow: hidden; border: 1px solid var(--border); font-size: 13.5px;
+  }
+  .storyboard-table th, .storyboard-table td {
+    padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--border);
+  }
+  .storyboard-table th { background: rgba(162, 130, 214, 0.08); color: var(--white); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+  .storyboard-table tr:last-child td { border-bottom: none; }
+
+  /* Twitch Sim */
   .twitch-sim {
     background: var(--twitch-bg); border: 1px solid var(--border); border-radius: 20px; overflow: hidden;
     display: grid; grid-template-columns: 1.55fr 0.85fr; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
@@ -181,10 +215,10 @@
   .twitch-channel-id { display: flex; align-items: center; gap: 14px; }
   .twitch-avatar {
     width: 58px; height: 58px; border-radius: 50%; padding: 3px;
-    background: linear-gradient(135deg, var(--pink), var(--lilac));
+    background: linear-gradient(135deg, var(--lilac), var(--bronze));
     display: flex; align-items: center; justify-content: center;
   }
-  .twitch-avatar img { width: 100%; height: 100%; border-radius: 50%; background: #14101d; object-fit: contain; padding: 4px; }
+  .twitch-avatar img { width: 100%; height: 100%; border-radius: 50%; background: #14121c; object-fit: contain; padding: 4px; }
   .twitch-panels-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
   @media (max-width: 640px) { .twitch-panels-grid { grid-template-columns: 1fr; } }
   .t-panel img { width: 100%; display: block; margin-bottom: 8px; cursor: zoom-in; }
@@ -206,23 +240,23 @@
   .chat-footer { border-top: 1px solid rgba(150, 150, 170, 0.15); padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
   .emote-picker { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .emote-btn {
-    background: rgba(200, 140, 255, 0.12); border: 1px solid var(--border); border-radius: 8px;
+    background: rgba(162, 130, 214, 0.12); border: 1px solid var(--border); border-radius: 8px;
     padding: 4px 8px; display: inline-flex; align-items: center; gap: 6px;
     cursor: pointer; color: var(--text); font-size: 11.5px; font-weight: 600;
   }
   body.light-preview .emote-btn { color: #1f1f23; }
-  .emote-btn:hover { transform: scale(1.06); border-color: var(--pink); }
+  .emote-btn:hover { transform: scale(1.06); border-color: var(--lilac); }
   .emote-btn img { width: 24px; height: 24px; }
   .chat-input-row { display: flex; gap: 8px; }
   .chat-input-row input {
     flex: 1; background: rgba(130, 120, 160, 0.14); border: 1px solid var(--border);
     border-radius: 8px; padding: 8px 10px; color: inherit; font-size: 13px; outline: none;
   }
-  .cp-bar { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; font-weight: 700; color: var(--pink); }
+  .cp-bar { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; font-weight: 700; color: var(--lilac); }
   .cp-bar span { display: inline-flex; align-items: center; gap: 6px; }
   .cp-bar img { width: 22px; height: 22px; }
 
-  .hud-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+  .hud-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
   .hud-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 14px; text-align: center; }
   .hud-item .hud-stage { background: #0e0e10; border-radius: 10px; padding: 10px; margin-bottom: 8px; }
   .hud-item img { width: 100%; display: block; cursor: zoom-in; }
@@ -233,7 +267,7 @@
   @media (max-width: 520px) { .grid-4 { grid-template-columns: 1fr; } }
   .emote-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; padding: 20px 16px; text-align: center; }
   .emote-stage {
-    background: radial-gradient(circle, rgba(255, 85, 184, 0.14), rgba(14, 14, 16, 0.92) 72%);
+    background: radial-gradient(circle, rgba(162, 130, 214, 0.12), rgba(14, 14, 16, 0.94) 72%);
     border-radius: 14px; padding: 18px; margin-bottom: 14px;
   }
   .emote-stage img { width: 150px; height: 150px; object-fit: contain; cursor: zoom-in; }
@@ -252,14 +286,6 @@
   }
   .badge-card .dl-row { justify-content: center; }
 
-  .palette-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 14px; }
-  @media (max-width: 780px) { .palette-row { grid-template-columns: repeat(2, 1fr); } }
-  .swatch { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; cursor: pointer; }
-  .swatch-color { height: 64px; }
-  .swatch-meta { padding: 10px 12px; font-size: 12px; }
-  .swatch-meta b { display: block; color: var(--white); font-size: 13px; }
-  .swatch-meta span { color: var(--muted); }
-
   .lightbox {
     position: fixed; inset: 0; background: rgba(6, 5, 10, 0.92); backdrop-filter: blur(8px);
     display: none; align-items: center; justify-content: center; z-index: 200; padding: 24px; cursor: zoom-out;
@@ -268,7 +294,7 @@
   .lightbox img { max-width: 92vw; max-height: 88vh; object-fit: contain; border-radius: 12px; }
   .toast {
     position: fixed; bottom: 24px; right: 24px;
-    background: linear-gradient(90deg, var(--pink), var(--lilac)); color: #120919;
+    background: linear-gradient(90deg, var(--lilac), var(--bronze)); color: #121019;
     font-weight: 800; font-size: 13px; padding: 10px 18px; border-radius: 999px;
     opacity: 0; transform: translateY(12px); transition: all 0.25s ease; pointer-events: none; z-index: 300;
   }
@@ -286,17 +312,17 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#top">
-      <img src="assets/web/z_logo.webp" alt="zeyzta logo" />
-      <span>ZEYZTA • APEX REBRAND</span>
+      <img src="assets/web/z_logo_v2.webp" alt="zeyzta V2 logo" />
+      <span>ZEYZTA • V2 OLGUN PALET</span>
     </a>
     <nav class="nav-links">
-      <a href="#amiral">5'li Amiral Gemisi</a>
+      <a href="#amiral">V2 Şeffaf Paneller</a>
+      <a href="#wow-apex">WoW × Apex Yönü</a>
       <a href="#canli-twitch">Canlı Simülasyon</a>
-      <a href="#hud-seti">HUD Seti</a>
       <a href="#logo-ikon">Logo &amp; Coin</a>
       <a href="#emotelar">Emote'lar</a>
       <a href="#rozetler">Rozetler</a>
-      <a class="cta-dl" href="downloads/zeyzta-twitch-paketi.zip" download>⬇ Tüm Paketi İndir (.ZIP)</a>
+      <a class="cta-dl" href="downloads/zeyzta-twitch-paketi.zip" download>⬇ Tüm Paket (.ZIP)</a>
     </nav>
   </div>
 </header>
@@ -305,118 +331,169 @@
 
   <section class="hero" style="padding-top: 46px;">
     <div>
-      <div class="pill">Şeffaf PNG • Apex Legends × Pembe &amp; Lila Tam Paket</div>
-      <h1><span>zeyzta</span> Kanal Tasarım Sunumu</h1>
+      <div class="pill">V2 Revizyon • Aşırı Pembe Azaltıldı • Çelik, Obsidyen &amp; Kısık Lila</div>
+      <h1><span>zeyzta</span> Revize Marka Sunumu</h1>
       <p>
-        <strong>Tamamı şeffaf arka planlı (transparent PNG)</strong> 5'li AAA 3D Pop-Out Apex Legends panel seti (<code>HAKKIMDA</code>, <code>KURALLAR</code>, <code>SİSTEM</code>, <code>BAĞIŞ</code>, <code>DISCORD</code>), özel Z × Apex logosu, Pembe Nessie kanal puanı ikonu, 4 özel emote ve 6 kademeli abone rozeti.
+        Tasarımcı geri bildirimine göre <strong>aşırı neon pembe baskısı %55+ düşürüldü</strong>; tüm 5'li şeffaf PNG panel seti, logo ve kanal puanı ikonu <strong>derin obsidyen, fırçalanmış çelik, kısık rünik lila ve kontrollü küllü gül</strong> tonlarına yeniden kalibre edildi. Ayrıca sonraki özgün render turu için <strong>World of Warcraft × Apex Legends dikdörtgen dışı / kare</strong> sanat yönetimi eklendi.
       </p>
       <div class="hero-actions">
-        <a class="btn-primary" href="downloads/zeyzta-twitch-paketi.zip" download>⬇ Tüm Şeffaf PNG Paketi (.ZIP • 8.6 MB)</a>
-        <a class="btn-ghost" href="#canli-twitch">Koyu / Açık Temada Canlı Test Et</a>
+        <a class="btn-primary" href="downloads/zeyzta-twitch-paketi.zip" download>⬇ V2 + V1 Tam Şeffaf Paket (.ZIP • 13.6 MB)</a>
+        <a class="btn-ghost" href="#wow-apex">WoW × Apex Sanat Yönetimini İncele</a>
       </div>
       <div class="hero-stats">
-        <div class="stat-chip"><b>5 + 5</b><span>Şeffaf Panel</span></div>
-        <div class="stat-chip"><b>2</b><span>Logo &amp; Coin</span></div>
-        <div class="stat-chip"><b>4</b><span>Özel Emote</span></div>
-        <div class="stat-chip"><b>6</b><span>Abone Rozeti</span></div>
+        <div class="stat-chip"><b>V2 + V1</b><span>Karşılaştırmalı Set</span></div>
+        <div class="stat-chip"><b>5 + 5</b><span>Şeffaf PNG Panel</span></div>
+        <div class="stat-chip"><b>3 Yön</b><span>WoW × Apex Palet</span></div>
+        <div class="stat-chip"><b>12</b><span>Logo, Emote, Rozet</span></div>
       </div>
     </div>
 
     <div class="hero-visual">
-      <img class="main-crest zoomable" src="assets/web/z_logo.webp" alt="zeyzta Z x Apex Esports Logosu" />
+      <img class="main-crest zoomable" id="heroCrest" src="assets/web/z_logo_v2.webp" alt="zeyzta V2 Z x Apex Esports Logosu" />
       <div class="mini-row">
-        <img src="assets/web/cp_coin.webp" alt="Nessie Coin" title="Kanal Puanı İkonu" />
+        <img src="assets/web/cp_coin_v2.webp" alt="V2 Nessie Coin" title="V2 Kanal Puanı İkonu" />
         <img src="assets/web/em_smirk.webp" alt="Smirk" title=":zeyztaSmirk:" />
         <img src="assets/web/em_love.webp" alt="Nessie Love" title=":zeyztaLove:" />
         <img src="assets/web/em_rage.webp" alt="Rage" title=":zeyztaRage:" />
         <img src="assets/web/em_loot.webp" alt="Loot" title=":zeyztaLoot:" />
       </div>
-      <span style="font-size: 12px; color: var(--muted);">Tüm dosyalar Twitch Koyu &amp; Açık tema için transparan PNG'dir</span>
+      <span style="font-size: 12px; color: var(--muted);">V2 Olgun Palet aktif • Aşağıdan V1 ile canlı kıyaslayabilirsin</span>
     </div>
   </section>
 
-  <!-- 01: ALL 5 TRANSPARENT FLAGSHIP PANELS -->
+  <!-- 01: V2 vs V1 TRANSPARENT 5-PANEL SET -->
   <section id="amiral">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">01 • Amiral Gemisi 5'li Tam Set (Şeffaf PNG)</div>
-        <h2>Tüm Paneller — Pop-Out AAA 3D Apex Serisi</h2>
+        <div class="sec-kicker">01 • Renk Revizyonu (Şeffaf PNG)</div>
+        <h2>5'li Amiral Gemisi — V2 Olgun Palet vs V1</h2>
       </div>
       <div class="sim-controls">
-        <button class="btn" id="btnChecker" onclick="toggleChecker()">Transparanlığı Test Et (Dama Arka Plan)</button>
+        <button class="btn active" id="btnPalV2" onclick="setPaletteVer('v2')">V2 Olgun Palet (Az Pembe)</button>
+        <button class="btn" id="btnPalV1" onclick="setPaletteVer('v1')">V1 Eski Neon Pembe</button>
+        <button class="btn" id="btnChecker" onclick="toggleChecker()">Transparan Dama Testi</button>
       </div>
     </div>
 
-    <div class="grid-2" style="margin-bottom: 20px;">
-      <div class="card">
-        <div class="img-box alpha-stage"><img class="zoomable" src="assets/web/flagship_hakkimda.webp" alt="HAKKIMDA — Wraith Void Queen" /></div>
-        <h3>HAKKIMDA — Wraith Void Queen</h3>
-        <p>Void portalından fırlayan AAA 3D Wraith, neon pembe Heirloom Kunai ve 3D Apex arması.</p>
-        <div class="dl-row">
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_hakkimda_transparent_640x276.png" download>⬇ Twitch Retina (640px Şeffaf)</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_hakkimda_transparent_320x138.png" download>⬇ 320px</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_hakkimda_full.png" download>⬇ Full HD</a>
-        </div>
-      </div>
+    <div class="grid-2" style="margin-bottom: 20px;" id="flagshipTopRow"></div>
+    <div class="grid-3" id="flagshipBotRow"></div>
 
-      <div class="card">
-        <div class="img-box alpha-stage"><img class="zoomable" src="assets/web/flagship_kurallar.webp" alt="KURALLAR — 3D Wingman &amp; Kunai" /></div>
-        <h3>KURALLAR — 3D Wingman, Kunai &amp; Evo-Shield</h3>
-        <p>Kırılan Evo-Shield içinden fırlayan özel pembe–lila Wingman ve Heirloom Kunai.</p>
-        <div class="dl-row">
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_kurallar_transparent_640x275.png" download>⬇ Twitch Retina (640px Şeffaf)</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_kurallar_transparent_320x138.png" download>⬇ 320px</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_kurallar_full.png" download>⬇ Full HD</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="grid-3">
-      <div class="card">
-        <div class="img-box alpha-stage"><img class="zoomable" src="assets/web/flagship_sistem.webp" alt="SİSTEM — Wattson &amp; Pembe Nessie" /></div>
-        <h3>SİSTEM — Wattson &amp; Pembe Nessie</h3>
-        <p>Elektrik mühendisi Wattson, elektrik arkları, Evo-Shield altıgenleri ve Pembe Nessie.</p>
-        <div class="dl-row">
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_sistem_transparent_640x271.png" download>⬇ 640px Şeffaf</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_sistem_transparent_320x136.png" download>⬇ 320px</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_sistem_full.png" download>⬇ Full HD</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="img-box alpha-stage"><img class="zoomable" src="assets/web/flagship_bagis.webp" alt="BAĞIŞ — Pembe Supply Bin" /></div>
-        <h3>BAĞIŞ — Pembe Supply Bin (Para Gönder)</h3>
-        <p>Apex coin ve kristal kalplerle taşan pembe–lila Supply Bin ve Void enerji halkası.</p>
-        <div class="dl-row">
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_bagis_transparent_640x275.png" download>⬇ 640px Şeffaf</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_bagis_transparent_320x138.png" download>⬇ 320px</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_bagis_full.png" download>⬇ Full HD</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="img-box alpha-stage"><img class="zoomable" src="assets/web/flagship_discord.webp" alt="DISCORD — Z x Apex Arması" /></div>
-        <h3>DISCORD — Z × Apex Kunai Arması</h3>
-        <p>Özel Z × Apex esports arması, neon Void portal halkası ve cıvatalı titanyum çerçeve.</p>
-        <div class="dl-row">
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_discord_transparent_640x275.png" download>⬇ 640px Şeffaf</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_discord_transparent_320x138.png" download>⬇ 320px</a>
-          <a class="dl-pill" href="downloads/amiral-gemisi-transparan/zeyzta_discord_full.png" download>⬇ Full HD</a>
-        </div>
-      </div>
+    <div class="card" style="margin-top: 22px;">
+      <div class="img-box" style="min-height: 220px;"><img class="zoomable" src="assets/web/showcase_v1_vs_v2.webp" alt="V1 vs V2 Yan Yana Karşılaştırma" style="max-height: 520px;" /></div>
+      <h3>Yan Yana Renk Kalibrasyonu (Sol: V1 Fazla Pembe • Sağ: V2 Olgun Çelik &amp; Lila)</h3>
+      <p>Cilt tonları (Wraith ve Wattson) doğal bırakılırken, parlak sakız pembe yüzeyler soğutulup derin titanyum çeliği ve kısık rünik lila tonlarına çekildi.</p>
     </div>
   </section>
 
-  <!-- 02 CANLI TWITCH -->
+  <!-- 02: WOW x APEX ART DIRECTION & NON-RECTANGULAR SILHOUETTES -->
+  <section id="wow-apex">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">02 • Yeni Konsept &amp; Sanat Yönetimi (Bir Sonraki Render Turu)</div>
+        <h2>World of Warcraft × Apex Legends — Dikdörtgen Dışı / Kare Yönler</h2>
+      </div>
+      <p class="sec-desc">Düz UI kutularından tamamen kopup paneli heykelsi bir mimari objeye / mühüre dönüştüren 3 özgün palet ve silüet yönü. Renk kutularına tıklayarak HEX kopyalayabilirsin.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="dir-card">
+        <span class="dir-tag">Yön 1 • Önerilen</span>
+        <h3 style="color:var(--white); font-size:18px;">Void Reliquary</h3>
+        <p style="font-size:13.5px; color:var(--muted);">
+          <strong>Konsept:</strong> WoW gotik oyma taş kemer &amp; rün taşları, ortasında açılan dar bir Apex Void yarığı ve altına kenetlenmiş taktiksel çelik kilit. Pembe oranı %10–15'in altında, sadece ışık kırılmasında.
+        </p>
+        <p style="font-size:12.5px; color:var(--steel);"><strong>Silüet:</strong> Kareye yakın / kemerli sunak taşı (die-cut)</p>
+        <div class="mini-swatches">
+          <div class="mini-sw" style="background:#100E16;" title="#100E16 Obsidyen" onclick="copyHex('#100E16')"></div>
+          <div class="mini-sw" style="background:#8E97A8;" title="#8E97A8 Eskitilmiş Çelik" onclick="copyHex('#8E97A8')"></div>
+          <div class="mini-sw" style="background:#1C1933;" title="#1C1933 Gece Çiviti" onclick="copyHex('#1C1933')"></div>
+          <div class="mini-sw" style="background:#9B78CF;" title="#9B78CF Rünik Lila" onclick="copyHex('#9B78CF')"></div>
+          <div class="mini-sw" style="background:#C85C84;" title="#C85C84 Küllü Gül" onclick="copyHex('#C85C84')"></div>
+        </div>
+      </div>
+
+      <div class="dir-card">
+        <span class="dir-tag">Yön 2 • Karanlık Demir</span>
+        <h3 style="color:var(--white); font-size:18px;">Forged Iron &amp; Arcane</h3>
+        <p style="font-size:13.5px; color:var(--muted);">
+          <strong>Konsept:</strong> Azeroth zindan/lonca armalarının asimetrik dövme siyah demir ve eskitilmiş bronz çerçevesi; kenarlarına saplanmış Kunai, kırık taş parçaları ve süzülen büyü rünleri.
+        </p>
+        <p style="font-size:12.5px; color:var(--steel);"><strong>Silüet:</strong> Asimetrik dövme kalkan + sarkan metal kurdele</p>
+        <div class="mini-swatches">
+          <div class="mini-sw" style="background:#141519;" title="#141519 Dövme Demir" onclick="copyHex('#141519')"></div>
+          <div class="mini-sw" style="background:#BFA06A;" title="#BFA06A Antik Bronz" onclick="copyHex('#BFA06A')"></div>
+          <div class="mini-sw" style="background:#6E7F99;" title="#6E7F99 Buzul Gri" onclick="copyHex('#6E7F99')"></div>
+          <div class="mini-sw" style="background:#9A7AC2;" title="#9A7AC2 Sisli Lavanta" onclick="copyHex('#9A7AC2')"></div>
+          <div class="mini-sw" style="background:#B84F78;" title="#B84F78 Şarap Pembesi" onclick="copyHex('#B84F78')"></div>
+        </div>
+      </div>
+
+      <div class="dir-card">
+        <span class="dir-tag">Yön 3 • Suramar Ay Işığı</span>
+        <h3 style="color:var(--white); font-size:18px;">Astral Sanctum</h3>
+        <p style="font-size:13.5px; color:var(--muted);">
+          <strong>Konsept:</strong> Night Elf / Suramar ay ışığı estetiği ile Apex taktiksel cam plakaların birleşimi; hilal ve rünik halkalardan oluşan serbest dış hatlı astral mühür.
+        </p>
+        <p style="font-size:12.5px; color:var(--steel);"><strong>Silüet:</strong> Kareye yakın astral mühür / asılı sancak</p>
+        <div class="mini-swatches">
+          <div class="mini-sw" style="background:#0E1222;" title="#0E1222 Gece Mavisi" onclick="copyHex('#0E1222')"></div>
+          <div class="mini-sw" style="background:#D6DEF0;" title="#D6DEF0 Ay Gümüşü" onclick="copyHex('#D6DEF0')"></div>
+          <div class="mini-sw" style="background:#5A4684;" title="#5A4684 Koyu Menekşe" onclick="copyHex('#5A4684')"></div>
+          <div class="mini-sw" style="background:#B598E0;" title="#B598E0 Soluk Lila" onclick="copyHex('#B598E0')"></div>
+          <div class="mini-sw" style="background:#D46F96;" title="#D46F96 Gül Yansıması" onclick="copyHex('#D46F96')"></div>
+        </div>
+      </div>
+    </div>
+
+    <table class="storyboard-table">
+      <thead>
+        <tr>
+          <th>Panel</th>
+          <th>Özgün WoW × Apex Hikâye Fikri (Kare / Heykelsi Silüet)</th>
+          <th>Mevcut Durum</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>HAKKIMDA</strong></td>
+          <td>Oymalı gotik rün kemerinden açılan Void yarığı + kemere saplı Kunai ve eskitilmiş gümüş "başçavuş" mührü</td>
+          <td style="color:var(--bronze);">V2 Olgun Palet hazır • WoW×Apex kare seri seçime hazır</td>
+        </tr>
+        <tr>
+          <td><strong>KURALLAR</strong></td>
+          <td>Kırık Azeroth rün taşı üzerinde mühürlü kalkan, etrafında süzülen yasak rünler ve taktiksel çelik zincir</td>
+          <td style="color:var(--bronze);">V2 Olgun Palet hazır • WoW×Apex kare seri seçime hazır</td>
+        </tr>
+        <tr>
+          <td><strong>SİSTEM</strong></td>
+          <td>Arcane rün çemberi içinde dönen kristalli işlemci çekirdeği, kenarında elektrik kıvılcımlı minik taş Nessie</td>
+          <td style="color:var(--bronze);">V2 Olgun Palet hazır • WoW×Apex kare seri seçime hazır</td>
+        </tr>
+        <tr>
+          <td><strong>BAĞIŞ</strong></td>
+          <td>Demir çemberli büyülü ganimet sandığı (WoW Loot Chest × Apex Supply Bin) — soğuk lila/bronz parıltılı rün sikkeleri</td>
+          <td style="color:var(--bronze);">V2 Olgun Palet hazır • WoW×Apex kare seri seçime hazır</td>
+        </tr>
+        <tr>
+          <td><strong>DISCORD</strong></td>
+          <td>Çift katmanlı dövme demir lonca sancağı + ortasında parlayan Z × Apex rünik geçit taşı (Hearthstone esintili)</td>
+          <td style="color:var(--bronze);">V2 Olgun Palet hazır • WoW×Apex kare seri seçime hazır</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 03 CANLI TWITCH -->
   <section id="canli-twitch">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">02 • İnteraktif Canlı Önizleme</div>
+        <div class="sec-kicker">03 • İnteraktif Canlı Önizleme</div>
         <h2>Twitch Kanalında Nasıl Görünecek?</h2>
       </div>
       <div class="sim-controls">
-        <button class="btn active" id="btnModeFlagship" onclick="setPanelMode('flagship')">5'li Amiral Gemisi (Şeffaf)</button>
-        <button class="btn" id="btnModeHud" onclick="setPanelMode('hud')">5'li Klasik HUD (Şeffaf)</button>
+        <button class="btn active" id="btnModeV2" onclick="setSimMode('v2')">V2 Olgun Palet (Yeni)</button>
+        <button class="btn" id="btnModeV1" onclick="setSimMode('v1')">V1 Neon Pembe</button>
+        <button class="btn" id="btnModeHud" onclick="setSimMode('hud')">Klasik HUD</button>
         <button class="btn" id="btnThemeToggle" onclick="toggleTwitchTheme()">Koyu / Açık Tema</button>
       </div>
     </div>
@@ -425,13 +502,13 @@
       <div class="twitch-about-col">
         <div class="twitch-channel-bar">
           <div class="twitch-channel-id">
-            <div class="twitch-avatar"><img src="assets/web/z_logo.webp" alt="zeyzta avatar" /></div>
+            <div class="twitch-avatar"><img src="assets/web/z_logo_v2.webp" alt="zeyzta avatar" /></div>
             <div>
               <div style="font-weight: 800; font-size: 18px;">zeyzta</div>
               <div style="font-size: 12.5px; color: var(--muted);">1,2 B takipçi • Hedef: 1.162 / 1.200</div>
             </div>
           </div>
-          <div style="font-size: 12.5px; background: rgba(255,85,184,0.14); border: 1px solid var(--border-hot); color: #ffb8e2; padding: 6px 12px; border-radius: 10px;">
+          <div style="font-size: 12.5px; background: rgba(162,130,214,0.14); border: 1px solid var(--border-accent); color: #dcd2f2; padding: 6px 12px; border-radius: 10px;">
             Kanzi burası TRT yayını değil, aile yayını değil.
           </div>
         </div>
@@ -441,30 +518,30 @@
       <div class="twitch-chat-col">
         <div class="chat-header">
           <span>Yayın Sohbeti (1:1 Ölçek)</span>
-          <span style="color: var(--pink); font-size: 11px;">● CANLI TEST</span>
+          <span style="color: var(--bronze); font-size: 11px;">● CANLI TEST</span>
         </div>
         <div class="chat-messages" id="chatFeed">
           <div class="chat-line">
             <img class="c-badge" src="downloads/abone-rozetleri/tier1_1ay_steel_lilac_18x18.png" alt="1 Ay" />
-            <b style="color:#c084fc;">yagiz_nowart:</b>
-            <span class="chat-msg-text">Yeni Apex paneller ve emote'lar ateş ediyor!</span>
+            <b style="color:#a992d6;">yagiz_nowart:</b>
+            <span class="chat-msg-text">V2 çelik-lila palet çok daha olgun olmuş!</span>
             <img class="c-emote" src="assets/web/em_smirk.webp" alt="smirk" />
           </div>
           <div class="chat-line">
             <img class="c-badge" src="downloads/abone-rozetleri/tier3_3ay_sakura_pembe_18x18.png" alt="3 Ay" />
-            <b style="color:#ff55b8;">zeyzta:</b>
+            <b style="color:#c85c84;">zeyzta:</b>
             <span class="chat-msg-text">Kanzi boş yapma aim izle</span>
             <img class="c-emote" src="assets/web/em_rage.webp" alt="rage" />
           </div>
           <div class="chat-line">
             <img class="c-badge" src="downloads/abone-rozetleri/tier5_9ay_rose_gold_18x18.png" alt="9 Ay" />
-            <b style="color:#f9a8d4;">nessie_fan:</b>
-            <span class="chat-msg-text">Pembe Nessie aşırı tatlı olmuş</span>
+            <b style="color:#bfa06a;">nessie_fan:</b>
+            <span class="chat-msg-text">Nessie her türlü efsane</span>
             <img class="c-emote" src="assets/web/em_love.webp" alt="love" />
           </div>
           <div class="chat-line">
             <img class="c-badge" src="downloads/abone-rozetleri/tier6_1yil_mythic_18x18.png" alt="1 Yıl" />
-            <b style="color:#fbbf24;">apex_pred99:</b>
+            <b style="color:#d6def0;">apex_pred99:</b>
             <span class="chat-msg-text">Sistem iyi ama yine de destek atalım</span>
             <img class="c-emote" src="assets/web/em_loot.webp" alt="loot" />
           </div>
@@ -481,60 +558,43 @@
             <button class="btn active" onclick="sendCustomChat()">Gönder</button>
           </div>
           <div class="cp-bar">
-            <span><img src="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_28x28.png" /> 14.850 Zey Puanı</span>
-            <span style="color: var(--muted); font-weight: 600;">Tıkla &amp; Emote Dene</span>
+            <span><img src="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_v2_28x28.png" /> 14.850 Zey Puanı (V2 Coin)</span>
+            <span style="color: var(--muted); font-weight: 600;">Tıkla &amp; Test Et</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 03 CLASSIC HUD SET (NOW TRANSPARENT TOO!) -->
-  <section id="hud-seti">
-    <div class="sec-head">
-      <div>
-        <div class="sec-kicker">03 • Kompakt Yedek Set (Şeffaf PNG)</div>
-        <h2>Klasik Minimal Neon HUD Panel Seti</h2>
-      </div>
-      <p class="sec-desc">Daha sade görünüm için şeffaf arka planlı 5'li kompakt HUD panel seti (640×200 &amp; 320×100).</p>
-    </div>
-    <div class="hud-grid">
-      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_hakkimda.webp" alt="HAKKIMDA" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_hakkimda_640x200_transparent.png" download>⬇ HAKKIMDA 640×200</a></div></div>
-      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_kurallar.webp" alt="KURALLAR" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_kurallar_640x200_transparent.png" download>⬇ KURALLAR 640×200</a></div></div>
-      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_sistem.webp" alt="SİSTEM" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_sistem_640x200_transparent.png" download>⬇ SİSTEM 640×200</a></div></div>
-      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_bagis.webp" alt="BAĞIŞ" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_bagis_640x200_transparent.png" download>⬇ BAĞIŞ 640×200</a></div></div>
-      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_discord.webp" alt="DISCORD" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_discord_640x200_transparent.png" download>⬇ DISCORD 640×200</a></div></div>
-    </div>
-  </section>
-
-  <!-- 04 LOGO & COIN -->
+  <!-- 04 LOGO & COIN (V2 DEFAULT + V1 DOWNLOAD) -->
   <section id="logo-ikon">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">04 • Marka Kimliği &amp; Kanal Puanı</div>
-        <h2>Esports Logosu &amp; Özel Kanal Puanı İkonu</h2>
+        <div class="sec-kicker">04 • Marka Kimliği &amp; Kanal Puanı (V2 Olgun Palet)</div>
+        <h2>Esports Logosu &amp; Kanal Puanı İkonu</h2>
       </div>
-      <p class="sec-desc">Şeffaf PNG olarak Discord sunucu ikonu, OBS filigranı ve Twitch Kanal Puanı olarak kullanıma hazır.</p>
+      <p class="sec-desc">V2 çelik-lila revizyonu varsayılan olarak aktif; dilersen V1 sürümleri de indirme linklerinde hazır.</p>
     </div>
     <div class="grid-2">
       <div class="card">
-        <div class="img-box alpha-stage" style="min-height: 260px;"><img class="zoomable" src="assets/web/z_logo.webp" alt="Z x Apex Kunai Logo" style="max-height: 220px;" /></div>
-        <h3>Z × Apex Kunai Esports Arması</h3>
-        <p>Cıvatalı titanyum kalkan, 3D krom <strong>Z</strong> + Apex delta birleşimi ve neon pembe Heirloom Kunai.</p>
+        <div class="img-box alpha-stage" style="min-height: 250px;"><img class="zoomable" src="assets/web/z_logo_v2.webp" alt="Z x Apex V2 Logo" style="max-height: 215px;" /></div>
+        <h3>Z × Apex Kunai Esports Arması (V2 Çelik &amp; Lila)</h3>
+        <p>Neon pembesi azaltılmış, soğuk titanyum ve kısık lila vurgulu şeffaf PNG arma.</p>
         <div class="dl-row">
-          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_esports_logo_512x512.png" download>⬇ 512×512 PNG</a>
-          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_esports_logo_256x256.png" download>⬇ 256×256 PNG</a>
+          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_esports_logo_v2_512x512.png" download>⬇ V2 512px</a>
+          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_esports_logo_v2_256x256.png" download>⬇ V2 256px</a>
+          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_esports_logo_512x512.png" download>⬇ V1 512px</a>
         </div>
       </div>
       <div class="card">
-        <div class="img-box alpha-stage" style="min-height: 260px;"><img class="zoomable" src="assets/web/cp_coin.webp" alt="Nessie Evo-Coin" style="max-height: 220px;" /></div>
-        <h3>Pembe Nessie Evo-Coin (Kanal Puanı)</h3>
-        <p>28×28 pikselde bile net okunan sekizgen titanyum jeton içinde kristal Evo-Shield ve Pembe Nessie.</p>
+        <div class="img-box alpha-stage" style="min-height: 250px;"><img class="zoomable" src="assets/web/cp_coin_v2.webp" alt="Nessie Evo-Coin V2" style="max-height: 215px;" /></div>
+        <h3>Nessie Evo-Coin (V2 Olgun Kanal Puanı)</h3>
+        <p>28×28 pikselde net seçilen yüksek kontrastlı, göz yormayan V2 jeton.</p>
         <div class="dl-row">
-          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_512x512.png" download>⬇ 512px</a>
-          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_112x112.png" download>⬇ 112px</a>
-          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_56x56.png" download>⬇ 56px</a>
-          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_28x28.png" download>⬇ 28px</a>
+          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_v2_512x512.png" download>⬇ V2 512px</a>
+          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_v2_112x112.png" download>⬇ V2 112px</a>
+          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_v2_28x28.png" download>⬇ V2 28px</a>
+          <a class="dl-pill" href="downloads/logo-ve-kanal-puani/zeyzta_kanal_puani_coin_512x512.png" download>⬇ V1 512px</a>
         </div>
       </div>
     </div>
@@ -545,9 +605,9 @@
     <div class="sec-head">
       <div>
         <div class="sec-kicker">05 • Özel Kanal Emote'ları</div>
-        <h2>4 Parçalık Apex Pembe–Lila Emote Seti</h2>
+        <h2>4 Parçalık Emote Seti (112 / 56 / 28px)</h2>
       </div>
-      <p class="sec-desc">Kalın koyu dış konturlu şeffaf PNG — Twitch resmi boyutlarıyla (112 / 56 / 28px + 512px HD).</p>
+      <p class="sec-desc">Kalın koyu dış konturlu şeffaf PNG — Twitch resmi boyutlarıyla.</p>
     </div>
     <div class="grid-4">
       <div class="emote-card">
@@ -559,7 +619,7 @@
       </div>
       <div class="emote-card">
         <div class="emote-stage alpha-stage"><img class="zoomable" src="assets/web/em_love.webp" alt="Pembe Nessie Kalp" /></div>
-        <h3 style="color:var(--white); font-size:16px;">Pembe Nessie Kalp</h3>
+        <h3 style="color:var(--white); font-size:16px;">Nessie Kalp</h3>
         <span style="color:var(--lilac); font-size:12.5px; font-weight:700;">:zeyztaLove:</span>
         <div class="size-strip"><div class="sz"><img src="assets/web/em_love.webp" width="56" height="56" />56px</div><div class="sz"><img src="assets/web/em_love.webp" width="28" height="28" />28px</div></div>
         <div class="dl-row"><a class="dl-pill" href="downloads/emotelar/zeyzta_nessie_love_112x112.png" download>⬇ 112px</a><a class="dl-pill" href="downloads/emotelar/zeyzta_nessie_love_512x512.png" download>⬇ 512px</a></div>
@@ -588,7 +648,7 @@
         <div class="sec-kicker">06 • Sadakat Kademeleri (72 / 36 / 18px)</div>
         <h2>6 Kademeli Abone Rozetleri</h2>
       </div>
-      <p class="sec-desc">Özel Z × Apex Kunai armasının 1 aydan 1 yıla kadar renk ve ışıltı evrimi — gerçek 18×18 ölçek ve tek tık indirme.</p>
+      <p class="sec-desc">Özel Z × Apex Kunai armasının 1 aydan 1 yıla renk ve metalik evrimi.</p>
     </div>
     <div class="grid-6">
       <div class="badge-card"><img class="big zoomable" src="assets/web/b1.webp" alt="1 Ay" /><div style="font-weight:800; color:var(--white);">1 Ay</div><div style="font-size:12px; color:var(--muted);">Steel Lilac</div><div class="tiny-preview"><img src="downloads/abone-rozetleri/tier1_1ay_steel_lilac_18x18.png" width="18" height="18" /> 18×18</div><div class="dl-row"><a class="dl-pill" href="downloads/abone-rozetleri/tier1_1ay_steel_lilac_72x72.png" download>⬇ 72px</a></div></div>
@@ -600,41 +660,26 @@
     </div>
   </section>
 
-  <!-- 07 PALETTE & BEFORE/AFTER -->
-  <section id="renkler">
+  <!-- 07 CLASSIC HUD ARCHIVE -->
+  <section id="hud-seti">
     <div class="sec-head">
       <div>
-        <div class="sec-kicker">07 • Tasarım Sistemi &amp; Karşılaştırma</div>
-        <h2>Renk Paleti &amp; Öncesi / Sonrası</h2>
+        <div class="sec-kicker">07 • Kompakt Yedek Set (Şeffaf PNG)</div>
+        <h2>Klasik Minimal Neon HUD Seti</h2>
       </div>
-      <p class="sec-desc">Renk kutularına tıklayarak HEX kodunu panoya kopyalayabilirsiniz.</p>
+      <p class="sec-desc">Daha küçük ve sade başlık şeridi isteyen durumlar için şeffaf PNG yedek seti.</p>
     </div>
-    <div class="palette-row">
-      <div class="swatch" onclick="copyHex('#0E0E10')"><div class="swatch-color" style="background:#0E0E10;"></div><div class="swatch-meta"><b>Twitch Obsidian</b><span>#0E0E10</span></div></div>
-      <div class="swatch" onclick="copyHex('#181326')"><div class="swatch-color" style="background:#181326;"></div><div class="swatch-meta"><b>Titanium Plum</b><span>#181326</span></div></div>
-      <div class="swatch" onclick="copyHex('#FF55B8')"><div class="swatch-color" style="background:#FF55B8;"></div><div class="swatch-meta"><b>Neon Sakura Pink</b><span>#FF55B8</span></div></div>
-      <div class="swatch" onclick="copyHex('#C88CFF')"><div class="swatch-color" style="background:#C88CFF;"></div><div class="swatch-meta"><b>Void Pastel Lilac</b><span>#C88CFF</span></div></div>
-      <div class="swatch" onclick="copyHex('#F5EEFF')"><div class="swatch-color" style="background:#F5EEFF;"></div><div class="swatch-meta"><b>Chrome Pearl</b><span>#F5EEFF</span></div></div>
+    <div class="hud-grid">
+      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_hakkimda.webp" alt="HAKKIMDA" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_hakkimda_640x200_transparent.png" download>⬇ HAKKIMDA 640×200</a></div></div>
+      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_kurallar.webp" alt="KURALLAR" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_kurallar_640x200_transparent.png" download>⬇ KURALLAR 640×200</a></div></div>
+      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_sistem.webp" alt="SİSTEM" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_sistem_640x200_transparent.png" download>⬇ SİSTEM 640×200</a></div></div>
+      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_bagis.webp" alt="BAĞIŞ" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_bagis_640x200_transparent.png" download>⬇ BAĞIŞ 640×200</a></div></div>
+      <div class="hud-item"><div class="hud-stage alpha-stage"><img class="zoomable" src="assets/web/hud_discord.webp" alt="DISCORD" /></div><div class="dl-row"><a class="dl-pill" href="downloads/hud-paneller-transparan/zeyzta_hud_discord_640x200_transparent.png" download>⬇ DISCORD 640×200</a></div></div>
     </div>
-
-    
-    <div class="grid-2" style="margin-top: 24px;">
-      <div class="card">
-        <div class="img-box"><img class="zoomable" src="assets/web/before_twitch.webp" alt="Öncesi" /></div>
-        <h3>Öncesi — Mevcut zeyzta Kanalı</h3>
-        <p>Düz koyu gri dikdörtgen kutular ve tek renk gri başlıklar.</p>
-      </div>
-      <div class="card">
-        <div class="img-box alpha-stage"><img class="zoomable" src="assets/web/showcase_5set.webp" alt="Sonrası — 5'li Tam Set" /></div>
-        <h3>Sonrası — 5'li Şeffaf AAA 3D Apex Pembe &amp; Lila Set</h3>
-        <p>HAKKIMDA, KURALLAR, SİSTEM, BAĞIŞ ve DISCORD — tamamı şeffaf arka planlı, Twitch Koyu &amp; Açık tema uyumlu.</p>
-      </div>
-    </div>
-    
   </section>
 
   <footer>
-    <div><strong>zeyzta</strong> — Apex Legends × Pembe &amp; Lila Twitch Marka Paketi (Tamamı Şeffaf PNG)</div>
+    <div><strong>zeyzta</strong> — V2 Olgun Palet + WoW × Apex Sanat Yönetimi (Tamamı Şeffaf PNG)</div>
     <div><a href="downloads/zeyzta-twitch-paketi.zip" download>⬇ Tüm Paketi İndir (.ZIP)</a> • <a href="https://github.com/alazfns/zeyzta-twitch-rebrand" target="_blank" rel="noopener">GitHub Deposu</a></div>
   </footer>
 </main>
@@ -645,22 +690,39 @@
 <div class="toast" id="toast">Kopyalandı!</div>
 
 <script>
-  const PANEL_DATA = {
-    flagship: [
-      { img: "assets/web/flagship_hakkimda.webp", text: "Ben zey<br>30 yo<br>emekli başçavuş" },
-      { img: "assets/web/flagship_sistem.webp", text: "İşlemci: AMD Ryzen 5 7500F (3.70 GHz)<br>Ekran Kartı: NVIDIA GeForce RTX 5070 (12 GB)<br>Klavye: Apex 3 TKL • Mouse: Rival 3 Gen 2 • Mik: GK65<br><i>Bunlar kötü daha iyisini al demek yerine para gönder</i>" },
-      { img: "assets/web/flagship_kurallar.webp", text: "Kanal sahibine ve topluluk üyelerine saygılı ol.<br>Aşırı argo ve pasif agresif hareketler yapma. (Ben senin yerine yaparım)<br>Diğer yayıncılar hakkında konuşma. Link paylaşma. Ya da siktir git." },
-      { img: "assets/web/flagship_bagis.webp", text: "Yayını desteklemek ve yeni ekipman fonuna katkıda bulunmak için tıklayabilirsin!" },
-      { img: "assets/web/flagship_discord.webp", text: "Yayın duyuruları ve squad bulmak için Discord sunucumuza katıl!" }
+  const FLAGSHIP_SETS = {
+    v2: [
+      { slug:'hakkimda', title:'HAKKIMDA — Wraith Void Queen (V2)', desc:'Aşırı pembe azaltıldı; soğuk çelik, obsidyen ve kısık rünik lila Void portalı.', img:"assets/web/v2_hakkimda.webp", r640:"downloads/v2-olgun-palet-transparan/zeyzta_hakkimda_v2_640x276.png", s320:"downloads/v2-olgun-palet-transparan/zeyzta_hakkimda_v2_320x138.png", full:"downloads/v2-olgun-palet-transparan/zeyzta_hakkimda_v2_full.png" },
+      { slug:'kurallar', title:'KURALLAR — 3D Wingman & Kunai (V2)', desc:'Fırçalanmış titanyum çeliği, kırılan kristal Evo-Shield ve dengeli lila ışık.', img:"assets/web/v2_kurallar.webp", r640:"downloads/v2-olgun-palet-transparan/zeyzta_kurallar_v2_640x275.png", s320:"downloads/v2-olgun-palet-transparan/zeyzta_kurallar_v2_320x138.png", full:"downloads/v2-olgun-palet-transparan/zeyzta_kurallar_v2_full.png" },
+      { slug:'sistem',   title:'SİSTEM — Wattson & Nessie (V2)', desc:'Doğal cilt tonu korundu; zırh ve elektrik arkları olgun gümüş-lila tonuna alındı.', img:"assets/web/v2_sistem.webp", r640:"downloads/v2-olgun-palet-transparan/zeyzta_sistem_v2_640x271.png", s320:"downloads/v2-olgun-palet-transparan/zeyzta_sistem_v2_320x136.png", full:"downloads/v2-olgun-palet-transparan/zeyzta_sistem_v2_full.png" },
+      { slug:'bagis',    title:'BAĞIŞ — Kristal Supply Bin (V2)', desc:'Parlak pembe yerine sofistike gümüş-lavanta ganimet sandığı ve kristal sikkeler.', img:"assets/web/v2_bagis.webp", r640:"downloads/v2-olgun-palet-transparan/zeyzta_bagis_v2_640x275.png", s320:"downloads/v2-olgun-palet-transparan/zeyzta_bagis_v2_320x138.png", full:"downloads/v2-olgun-palet-transparan/zeyzta_bagis_v2_full.png" },
+      { slug:'discord',  title:'DISCORD — Z × Apex Arması (V2)', desc:'Koyu titanyum Z × Apex arması ve kısık rünik lila portal halkası.', img:"assets/web/v2_discord.webp", r640:"downloads/v2-olgun-palet-transparan/zeyzta_discord_v2_640x275.png", s320:"downloads/v2-olgun-palet-transparan/zeyzta_discord_v2_320x138.png", full:"downloads/v2-olgun-palet-transparan/zeyzta_discord_v2_full.png" }
     ],
-    hud: [
-      { img: "assets/web/hud_hakkimda.webp", text: "Ben zey<br>30 yo<br>emekli başçavuş" },
-      { img: "assets/web/hud_sistem.webp", text: "AMD Ryzen 5 7500F • RTX 5070 12 GB • Apex 3 TKL • Rival 3 Gen 2 • GK65" },
-      { img: "assets/web/hud_kurallar.webp", text: "Saygılı ol, pasif agresif hareketler yapma, link paylaşma." },
-      { img: "assets/web/hud_bagis.webp", text: "Yayını desteklemek için tıklayabilirsin!" },
-      { img: "assets/web/hud_discord.webp", text: "Topluluk sunucusuna katıl!" }
+    v1: [
+      { slug:'hakkimda', title:'HAKKIMDA — Wraith Void Queen (V1)', desc:'İlk sürüm — yüksek doygunluklu neon pembe & lila.', img:"assets/web/v1_hakkimda.webp", r640:"downloads/v1-neon-pembe-transparan/zeyzta_hakkimda_transparent_640x276.png", s320:"downloads/v1-neon-pembe-transparan/zeyzta_hakkimda_transparent_320x138.png", full:"downloads/v1-neon-pembe-transparan/zeyzta_hakkimda_v1_full.png" },
+      { slug:'kurallar', title:'KURALLAR — 3D Wingman & Kunai (V1)', desc:'İlk sürüm — yüksek doygunluklu neon pembe & lila.', img:"assets/web/v1_kurallar.webp", r640:"downloads/v1-neon-pembe-transparan/zeyzta_kurallar_transparent_640x275.png", s320:"downloads/v1-neon-pembe-transparan/zeyzta_kurallar_transparent_320x138.png", full:"downloads/v1-neon-pembe-transparan/zeyzta_kurallar_v1_full.png" },
+      { slug:'sistem',   title:'SİSTEM — Wattson & Nessie (V1)', desc:'İlk sürüm — yüksek doygunluklu neon pembe & lila.', img:"assets/web/v1_sistem.webp", r640:"downloads/v1-neon-pembe-transparan/zeyzta_sistem_transparent_640x271.png", s320:"downloads/v1-neon-pembe-transparan/zeyzta_sistem_transparent_320x136.png", full:"downloads/v1-neon-pembe-transparan/zeyzta_sistem_v1_full.png" },
+      { slug:'bagis',    title:'BAĞIŞ — Pembe Supply Bin (V1)', desc:'İlk sürüm — yüksek doygunluklu neon pembe & lila.', img:"assets/web/v1_bagis.webp", r640:"downloads/v1-neon-pembe-transparan/zeyzta_bagis_transparent_640x275.png", s320:"downloads/v1-neon-pembe-transparan/zeyzta_bagis_transparent_320x138.png", full:"downloads/v1-neon-pembe-transparan/zeyzta_bagis_v1_full.png" },
+      { slug:'discord',  title:'DISCORD — Z × Apex Arması (V1)', desc:'İlk sürüm — yüksek doygunluklu neon pembe & lila.', img:"assets/web/v1_discord.webp", r640:"downloads/v1-neon-pembe-transparan/zeyzta_discord_transparent_640x275.png", s320:"downloads/v1-neon-pembe-transparan/zeyzta_discord_transparent_320x138.png", full:"downloads/v1-neon-pembe-transparan/zeyzta_discord_v1_full.png" }
     ]
   };
+
+  const SIM_TEXTS = {
+    hakkimda: "Ben zey<br>30 yo<br>emekli başçavuş",
+    sistem: "İşlemci: AMD Ryzen 5 7500F (3.70 GHz)<br>Ekran Kartı: NVIDIA GeForce RTX 5070 (12 GB)<br>Klavye: Apex 3 TKL • Mouse: Rival 3 Gen 2 • Mik: GK65<br><i>Bunlar kötü daha iyisini al demek yerine para gönder</i>",
+    kurallar: "Kanal sahibine ve topluluk üyelerine saygılı ol.<br>Aşırı argo ve pasif agresif hareketler yapma. (Ben senin yerine yaparım)<br>Link paylaşma. Ya da siktir git.",
+    bagis: "Yayını desteklemek ve ekipman fonuna katkıda bulunmak için tıklayabilirsin!",
+    discord: "Yayın duyuruları ve squad bulmak için Discord sunucumuza katıl!"
+  };
+
+  const HUD_IMGS = {
+    hakkimda: "assets/web/hud_hakkimda.webp",
+    sistem: "assets/web/hud_sistem.webp",
+    kurallar: "assets/web/hud_kurallar.webp",
+    bagis: "assets/web/hud_bagis.webp",
+    discord: "assets/web/hud_discord.webp"
+  };
+
   const EMOTES = { smirk: "assets/web/em_smirk.webp", love: "assets/web/em_love.webp", rage: "assets/web/em_rage.webp", loot: "assets/web/em_loot.webp" };
   const BADGES = [
     "downloads/abone-rozetleri/tier1_1ay_steel_lilac_18x18.png",
@@ -670,28 +732,57 @@
     "downloads/abone-rozetleri/tier5_9ay_rose_gold_18x18.png",
     "downloads/abone-rozetleri/tier6_1yil_mythic_18x18.png"
   ];
-  function setPanelMode(mode) {
-    document.getElementById('btnModeFlagship').classList.toggle('active', mode === 'flagship');
-    document.getElementById('btnModeHud').classList.toggle('active', mode === 'hud');
-    document.getElementById('simPanelsGrid').innerHTML = PANEL_DATA[mode].map(p => `
-      <div class="t-panel">
-        <img class="zoomable" src="${p.img}" alt="Panel" onclick="openLightbox(this.src)" />
-        <p>${p.text}</p>
+
+  let isCheckerOn = false;
+
+  function renderCard(p) {
+    return `
+      <div class="card">
+        <div class="img-box alpha-stage ${isCheckerOn ? 'checker' : ''}"><img class="zoomable" src="${p.img}" alt="${p.title}" onclick="openLightbox(this.src)" /></div>
+        <h3>${p.title}</h3>
+        <p>${p.desc}</p>
+        <div class="dl-row">
+          <a class="dl-pill" href="${p.r640}" download>⬇ 640px Şeffaf</a>
+          <a class="dl-pill" href="${p.s320}" download>⬇ 320px</a>
+          <a class="dl-pill" href="${p.full}" download>⬇ Full HD</a>
+        </div>
       </div>
-    `).join('');
+    `;
   }
+
+  function setPaletteVer(ver) {
+    document.getElementById('btnPalV2').classList.toggle('active', ver === 'v2');
+    document.getElementById('btnPalV1').classList.toggle('active', ver === 'v1');
+    const list = FLAGSHIP_SETS[ver];
+    document.getElementById('flagshipTopRow').innerHTML = list.slice(0, 2).map(renderCard).join('');
+    document.getElementById('flagshipBotRow').innerHTML = list.slice(2, 5).map(renderCard).join('');
+  }
+
+  function setSimMode(mode) {
+    ['v2','v1','hud'].forEach(m => document.getElementById('btnMode' + m.toUpperCase()).classList.toggle('active', m === mode));
+    const order = ['hakkimda', 'sistem', 'kurallar', 'bagis', 'discord'];
+    const grid = document.getElementById('simPanelsGrid');
+    grid.innerHTML = order.map(slug => {
+      let src = HUD_IMGS[slug];
+      if (mode === 'v2' || mode === 'v1') {
+        src = FLAGSHIP_SETS[mode].find(x => x.slug === slug).img;
+      }
+      return `<div class="t-panel"><img class="zoomable" src="${src}" alt="${slug}" onclick="openLightbox(this.src)" /><p>${SIM_TEXTS[slug]}</p></div>`;
+    }).join('');
+  }
+
   function toggleTwitchTheme() { document.body.classList.toggle('light-preview'); }
   function toggleChecker() {
-    const btn = document.getElementById('btnChecker');
-    btn.classList.toggle('active');
-    document.querySelectorAll('.alpha-stage').forEach(el => el.classList.toggle('checker'));
+    isCheckerOn = !isCheckerOn;
+    document.getElementById('btnChecker').classList.toggle('active', isCheckerOn);
+    document.querySelectorAll('.alpha-stage').forEach(el => el.classList.toggle('checker', isCheckerOn));
   }
   function appendChatLine(msgText, emoteKey) {
     const feed = document.getElementById('chatFeed');
     const b = BADGES[Math.floor(Math.random() * BADGES.length)];
     const div = document.createElement('div');
     div.className = 'chat-line';
-    div.innerHTML = `<img class="c-badge" src="${b}" /><b style="color:#ff55b8;">zeyzta_viewer:</b><span class="chat-msg-text">${msgText}</span>${emoteKey ? `<img class="c-emote" src="${EMOTES[emoteKey]}" />` : ''}`;
+    div.innerHTML = `<img class="c-badge" src="${b}" /><b style="color:#a282d6;">zeyzta_viewer:</b><span class="chat-msg-text">${msgText}</span>${emoteKey ? `<img class="c-emote" src="${EMOTES[emoteKey]}" />` : ''}`;
     feed.appendChild(div);
     feed.scrollTop = feed.scrollHeight;
   }
@@ -715,7 +806,9 @@
     t.classList.add('show');
     setTimeout(() => t.classList.remove('show'), 1800);
   }
-  setPanelMode('flagship');
+
+  setPaletteVer('v2');
+  setSimMode('v2');
 </script>
 </body>
 </html>
